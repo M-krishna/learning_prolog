@@ -18,3 +18,5 @@ can_approve(Person, Report) :-
     manager(Person),
     in_team(Person, Team),
     report_team(Report, Team).
+
+has_team(Person) :- in_team(Person, _Team).
